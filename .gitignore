@@ -1,0 +1,26 @@
+/target/
+/.idea/
+/.vscode/
+*.log
+*.tmp
+*.bak
+
+# Local reports may contain paths or game/save metadata.
+/reports/
+/snapshots/
+/local-data/
+/lat.md/.cache/
+
+# Never commit real saves or local application databases.
+*.save
+*.sav
+*.sqlite
+*.sqlite3
+*.db
+
+# Frontend artifacts reserved for later Tauri phases.
+/node_modules/
+/dist/
+/artifacts/
+/src-tauri/gen/
+/src-tauri/target/

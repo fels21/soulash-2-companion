@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default permissions for local read-only companion UI",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:default"]
+}
